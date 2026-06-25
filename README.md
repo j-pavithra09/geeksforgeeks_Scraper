@@ -3,7 +3,11 @@
 Convert any GeeksforGeeks tutorial index page into a single, clean PDF for offline studying — with highlights, annotations, and OneNote support.
 
 ---
+## Credits
+- Content sourced from [GeeksforGeeks](https://www.geeksforgeeks.org)
+- PDF compiler built with assistance from [Claude](https://claude.ai) by Anthropic
 
+---
 ## Setup (First Time Only)
 
 **1. Make sure Python is installed**
